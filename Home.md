@@ -12,8 +12,4 @@ prequisites.:
 3)change inbound rules on vm network security groups ex:80,8080,8888 etc. here which one you want to access other wise you cant access
 
 
-procedure :
-1.pull the image 
-```
-docker pull nginx
-```
+
